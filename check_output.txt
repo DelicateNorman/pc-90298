@@ -1,0 +1,21 @@
+$ python3 -IBS submission/verify.py
+GL(3,2) permutations 168 patterns 13
+id terms sum centralizing-labels min
+1 27 65 32768 13
+4 26 65 32768 13
+5 26 65 32768 13
+6 8 69 32768 65
+9 15 1449 32768 1365
+12 33 1881 32768 325
+
+$ python3 -IBS submission/crosscheck.py
+exact slack, Gram, leakage and overlap constants OK
+outside the known code: [(12, 16), (16, 240), (20, 216), (24, 16), (28, 12)]
+translated four-point second moments nonzero in 3,4,5 bits
+id 1 minimum 13 loss at least 1/392 mutation fails
+id 4 minimum 13 loss at least 1/392 mutation fails
+id 5 minimum 13 loss at least 1/392 mutation fails
+id 6 minimum 65 loss at least 5/424 mutation fails
+id 9 minimum 1365 loss at least 5/424 mutation fails
+id 12 minimum 325 loss at least 25/11336 mutation fails
+
